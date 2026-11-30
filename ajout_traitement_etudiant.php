@@ -10,7 +10,7 @@
     $sql = "INSERT INTO etudiant (id, nom, filiere,moyenne)
             VALUES ('$id', '$nom', '$filiere','$moyenne')";
     if (mysqli_query($connexion, $sql)) {
-        echo "utilisateur ajouté avec succès (id " . mysqli_insert_id($connexion) . ")";
+        echo "etudiant ajouté avec succès (id " . mysqli_insert_id($connexion) . ")";
     } else {
         echo "Erreur : " . mysqli_error($connexion);
     }

@@ -10,7 +10,7 @@
  
     if (mysqli_query($connexion, $sql)) {
 		if (mysqli_affected_rows($connexion)>0){
-		echo"etudiant supprimer avec succes";}
+		echo"matiere supprimer avec succes";}
 		else{
 		echo"Aucun matiere n a cette id";}}
      else {
